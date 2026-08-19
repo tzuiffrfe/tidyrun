@@ -1,0 +1,4 @@
+{"kind": "helper", "ok": true, "provider": "gemini", "model": "gemini-2.5-flash", "role": "plan", "total_tokens": 4293, "latency_ms": 4365.4, "ts": "2026-08-18T18:45:34.294213+00:00"}
+{"kind": "helper", "ok": true, "provider": "nvidia", "model": "openai/gpt-oss-20b", "role": "reason", "fallback_from": "gemini", "total_tokens": 4401, "ts": "2026-08-18T18:45:49.022213+00:00"}
+{"kind": "helper", "ok": true, "provider": "nvidia", "model": "openai/gpt-oss-20b", "role": "review", "fallback_from": "gemini", "total_tokens": 5026, "ts": "2026-08-18T18:46:14.177335+00:00"}
+{"kind": "helper", "ok": true, "provider": "nvidia", "model": "openai/gpt-oss-20b", "role": "compress", "fallback_from": "gemini", "total_tokens": 928, "ts": "2026-08-18T18:46:21.332052+00:00"}
