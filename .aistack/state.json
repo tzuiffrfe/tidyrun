@@ -16,7 +16,7 @@
       "ts": "2026-08-18T18:46:21.337330+00:00"
     },
     {
-      "text": "The workspace uses pnpm, with root scripts `npm run test -w @leanagent/core` and `npm run test -w @leanagent/cli`.",
+      "text": "The workspace uses pnpm, with root scripts `npm run test -w @tidyrun/core` and `npm run test -w @tidyrun/cli`.",
       "source": "compress",
       "ts": "2026-08-18T18:46:21.337330+00:00"
     },
@@ -41,7 +41,7 @@
       "ts": "2026-08-18T18:46:21.337330+00:00"
     },
     {
-      "text": "Each workspace package (`@leanagent/core`, `@leanagent/cli`) must expose a `test` script.",
+      "text": "Each workspace package (`@tidyrun/core`, `@tidyrun/cli`) must expose a `test` script.",
       "source": "compress",
       "ts": "2026-08-18T18:46:21.337330+00:00"
     },

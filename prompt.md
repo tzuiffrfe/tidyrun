@@ -2,7 +2,7 @@ You are the principal engineer, product architect, AI-agent infrastructure resea
 
 
 
-\# LeanAgent
+\# TidyRun
 
 
 
@@ -10,11 +10,11 @@ You are the principal engineer, product architect, AI-agent infrastructure resea
 
 
 
-> \*\*LeanAgent automatically removes wasted work from AI coding agents without requiring another AI model.\*\*
+> \*\*TidyRun automatically removes wasted work from AI coding agents without requiring another AI model.\*\*
 
 
 
-LeanAgent is a universal local-first optimization runtime that sits between AI coding agents and the tools/repository they interact with.
+TidyRun is a universal local-first optimization runtime that sits between AI coding agents and the tools/repository they interact with.
 
 
 
@@ -60,7 +60,7 @@ The long-term product ambition is:
 
 
 
-> \*\*If someone installs Codex, Claude Code, Cursor, Gemini CLI, OpenCode, Cline, or another coding agent, LeanAgent should be one of the first companion tools worth installing.\*\*
+> \*\*If someone installs Codex, Claude Code, Cursor, Gemini CLI, OpenCode, Cline, or another coding agent, TidyRun should be one of the first companion tools worth installing.\*\*
 
 
 
@@ -114,7 +114,7 @@ Agents frequently:
 
 
 
-LeanAgent should attack this entire category.
+TidyRun should attack this entire category.
 
 
 
@@ -186,7 +186,7 @@ Quality always takes priority over saving resources.
 
 
 
-If LeanAgent cannot safely optimize an operation:
+If TidyRun cannot safely optimize an operation:
 
 
 
@@ -214,7 +214,7 @@ These are architectural principles.
 
 
 
-LeanAgent must work fully locally.
+TidyRun must work fully locally.
 
 
 
@@ -228,7 +228,7 @@ Default behavior:
 
 \* no mandatory telemetry,
 
-\* no external LeanAgent service,
+\* no external TidyRun service,
 
 \* no uploading repository code,
 
@@ -240,7 +240,7 @@ Default behavior:
 
 
 
-LeanAgent's core optimization engine must require:
+TidyRun's core optimization engine must require:
 
 
 
@@ -264,7 +264,7 @@ Optional AI-based plugins may be possible in the future, but the core product mu
 
 
 
-Do not architect LeanAgent around one provider.
+Do not architect TidyRun around one provider.
 
 
 
@@ -360,9 +360,9 @@ Users must always be able to:
 
 \* bypass optimization for one operation,
 
-\* disable LeanAgent per session,
+\* disable TidyRun per session,
 
-\* remove LeanAgent cleanly.
+\* remove tidyrun cleanly.
 
 
 
@@ -374,7 +374,7 @@ Users must always be able to:
 
 
 
-LeanAgent should behave as a runtime/interception layer.
+TidyRun should behave as a runtime/interception layer.
 
 
 
@@ -386,7 +386,7 @@ Conceptually:
 
 &#x20;                    ┌──────────────────────┐
 
-&#x20;                    │       LeanAgent      │
+&#x20;                    │       TidyRun      │
 
 &#x20;                    │                      │
 
@@ -642,7 +642,7 @@ Do not over-engineer abstractions that have no actual use.
 
 
 
-This is one of LeanAgent's most important systems.
+This is one of TidyRun's most important systems.
 
 
 
@@ -680,7 +680,7 @@ Return:
 
 ```text
 
-LEANAGENT: UNCHANGED
+TidyRun: UNCHANGED
 
 
 
@@ -836,7 +836,7 @@ Provide:
 
 ```text
 
-leanagent fetch <handle>
+TidyRun fetch <handle>
 
 ```
 
@@ -1016,7 +1016,7 @@ Assertion:
 
 Full output:
 
-LA://command/c8902
+TR://command/c8902
 
 ```
 
@@ -1042,7 +1042,7 @@ Never simply cut the first/last N lines and hope.
 
 
 
-Whenever LeanAgent compresses output, store the raw output locally.
+Whenever TidyRun compresses output, store the raw output locally.
 
 
 
@@ -1056,7 +1056,7 @@ Example:
 
 ```text
 
-\~/.leanagent/artifacts/
+\~/.tidyrun/artifacts/
 
 ```
 
@@ -1098,11 +1098,11 @@ Provide CLI commands:
 
 ```bash
 
-leanagent show <artifact>
+tidyrun show <artifact>
 
-leanagent cat <artifact>
+tidyrun cat <artifact>
 
-leanagent search <artifact> <term>
+tidyrun search <artifact> <term>
 
 ```
 
@@ -1154,7 +1154,7 @@ Example:
 
 ```text
 
-LEANAGENT CACHE HIT
+tidyrun cache HIT
 
 
 
@@ -1180,7 +1180,7 @@ auth/session.test.ts:82
 
 Full previous output:
 
-LA://command/f29ac
+TR://command/f29ac
 
 ```
 
@@ -1232,7 +1232,7 @@ Go beyond command caching.
 
 
 
-LeanAgent should support reusable verified artifacts such as:
+TidyRun should support reusable verified artifacts such as:
 
 
 
@@ -1428,7 +1428,7 @@ Then return structured intervention:
 
 ```text
 
-LEANAGENT LOOP DETECTED
+TidyRun LOOP DETECTED
 
 
 
@@ -1632,7 +1632,7 @@ src/auth/token.ts
 
 
 
-LeanAgent selected:
+TidyRun selected:
 
 
 
@@ -1686,7 +1686,7 @@ Prefer native incremental capabilities.
 
 
 
-LeanAgent should orchestrate existing efficient mechanisms rather than recreate them poorly.
+TidyRun should orchestrate existing efficient mechanisms rather than recreate them poorly.
 
 
 
@@ -1762,7 +1762,7 @@ Do not build an enormous semantic search database unless proven necessary.
 
 
 
-Create one canonical LeanAgent configuration.
+Create one canonical TidyRun configuration.
 
 
 
@@ -1772,7 +1772,7 @@ Use:
 
 ```text
 
-leanagent.yaml
+tidyrun.yaml
 
 ```
 
@@ -1872,13 +1872,13 @@ Different agents use different instruction files.
 
 
 
-LeanAgent should provide:
+TidyRun should provide:
 
 
 
 ```bash
 
-leanagent sync
+tidyrun sync
 
 ```
 
@@ -1914,7 +1914,7 @@ Never overwrite unrelated user instructions.
 
 
 
-Create clearly marked LeanAgent-managed sections.
+Create clearly marked TidyRun-managed sections.
 
 
 
@@ -1924,11 +1924,11 @@ Example:
 
 ```markdown
 
-<!-- leanagent:start -->
+<!-- TidyRun:start -->
 
 
 
-\## LeanAgent efficiency rules
+\## TidyRun efficiency rules
 
 
 
@@ -1940,17 +1940,17 @@ Example:
 
 \- Use incremental verification while iterating.
 
-\- Retrieve full LeanAgent artifacts only when necessary.
+\- Retrieve full TidyRun artifacts only when necessary.
 
 
 
-<!-- leanagent:end -->
+<!-- TidyRun:end -->
 
 ```
 
 
 
-Keep LeanAgent's canonical rules centrally managed.
+Keep TidyRun's canonical rules centrally managed.
 
 
 
@@ -2054,7 +2054,7 @@ Provide:
 
 ```bash
 
-leanagent run -- <command>
+tidyrun run -- <command>
 
 ```
 
@@ -2090,17 +2090,17 @@ Useful tools/resources might include:
 
 ```text
 
-leanagent\_get\_artifact
+TidyRun\_get\_artifact
 
-leanagent\_search\_artifact
+TidyRun\_search\_artifact
 
-leanagent\_repository\_state
+TidyRun\_repository\_state
 
-leanagent\_affected\_tests
+TidyRun\_affected\_tests
 
-leanagent\_cache\_lookup
+TidyRun\_cache\_lookup
 
-leanagent\_session\_stats
+TidyRun\_session\_stats
 
 ```
 
@@ -2110,7 +2110,7 @@ Do not make MCP the entire architecture.
 
 
 
-LeanAgent should work independently.
+TidyRun should work independently.
 
 
 
@@ -2132,7 +2132,7 @@ Implement:
 
 ```bash
 
-leanagent stats
+tidyrun stats
 
 ```
 
@@ -2148,7 +2148,7 @@ Example:
 
 ```text
 
-LeanAgent
+TidyRun
 
 ────────────────────────────────────
 
@@ -2314,7 +2314,7 @@ For model usage:
 
 
 
-only claim avoided requests/tokens where LeanAgent can establish them.
+only claim avoided requests/tokens where TidyRun can establish them.
 
 
 
@@ -2340,13 +2340,13 @@ Create:
 
 ```bash
 
-leanagent benchmark
+tidyrun benchmark
 
 ```
 
 
 
-LeanAgent must be able to demonstrate whether it helps.
+TidyRun must be able to demonstrate whether it helps.
 
 
 
@@ -2386,7 +2386,7 @@ BASELINE
 
 vs
 
-LEANAGENT
+TidyRun
 
 ```
 
@@ -2474,7 +2474,7 @@ machine-readable benchmark report
 
 
 
-LeanAgent must detect when optimization hurts outcomes.
+TidyRun must detect when optimization hurts outcomes.
 
 
 
@@ -2506,7 +2506,7 @@ Provide:
 
 ```bash
 
-leanagent doctor
+tidyrun doctor
 
 ```
 
@@ -2570,7 +2570,7 @@ recommend disabling it.
 
 
 
-LeanAgent should eventually also watch the SOFTWARE being generated.
+TidyRun should eventually also watch the SOFTWARE being generated.
 
 
 
@@ -2610,7 +2610,7 @@ Example:
 
 ```text
 
-LEANAGENT STRUCTURAL WARNING
+TidyRun STRUCTURAL WARNING
 
 
 
@@ -2652,7 +2652,7 @@ Do not use subjective “AI slop score.”
 
 
 
-Where supported, LeanAgent may expose information helping an agent avoid expensive reasoning for deterministic work.
+Where supported, TidyRun may expose information helping an agent avoid expensive reasoning for deterministic work.
 
 
 
@@ -2700,7 +2700,7 @@ Keep this modular and optional.
 
 
 
-Eventually LeanAgent may integrate with:
+Eventually TidyRun may integrate with:
 
 
 
@@ -2756,7 +2756,7 @@ Design for users running:
 
 
 
-LeanAgent should help small models by reducing:
+TidyRun should help small models by reducing:
 
 
 
@@ -2768,7 +2768,7 @@ LeanAgent should help small models by reducing:
 
 
 
-This can make local coding agents more usable without pretending LeanAgent changes the model itself.
+This can make local coding agents more usable without pretending TidyRun changes the model itself.
 
 
 
@@ -2780,7 +2780,7 @@ This can make local coding agents more usable without pretending LeanAgent chang
 
 
 
-LeanAgent should be environmentally responsible without fake climate marketing.
+TidyRun should be environmentally responsible without fake climate marketing.
 
 
 
@@ -2854,7 +2854,7 @@ If carbon estimates are ever implemented:
 
 
 
-LeanAgent will interact with potentially sensitive source code.
+TidyRun will interact with potentially sensitive source code.
 
 
 
@@ -2954,7 +2954,7 @@ Protect against path traversal and unsafe symlink behavior.
 
 
 
-LeanAgent should be extensible.
+TidyRun should be extensible.
 
 
 
@@ -2992,13 +2992,13 @@ Example package names:
 
 ```text
 
-@leanagent/adapter-claude
+@TidyRun/adapter-claude
 
-@leanagent/adapter-codex
+@TidyRun/adapter-codex
 
-@leanagent/filter-vitest
+@TidyRun/filter-vitest
 
-@leanagent/filter-pytest
+@TidyRun/filter-pytest
 
 ```
 
@@ -3026,31 +3026,31 @@ Core commands:
 
 ```bash
 
-leanagent init
+tidyrun init
 
-leanagent run
+tidyrun run
 
-leanagent status
+TidyRun status
 
-leanagent stats
+tidyrun stats
 
-leanagent benchmark
+tidyrun benchmark
 
-leanagent doctor
+tidyrun doctor
 
-leanagent sync
+tidyrun sync
 
-leanagent config
+TidyRun config
 
-leanagent cache
+tidyrun cache
 
-leanagent show
+tidyrun show
 
-leanagent clean
+tidyrun clean
 
-leanagent adapters
+tidyrun adapters
 
-leanagent rules
+tidyrun rules
 
 ```
 
@@ -3062,31 +3062,31 @@ Examples:
 
 ```bash
 
-leanagent init
+tidyrun init
 
 
 
-leanagent stats --last
+tidyrun stats --last
 
 
 
-leanagent cache stats
+tidyrun cache stats
 
 
 
-leanagent rules list
+tidyrun rules list
 
 
 
-leanagent rules disable loop-detection
+tidyrun rules disable loop-detection
 
 
 
-leanagent show LA://command/abc123
+tidyrun show TR://command/abc123
 
 
 
-leanagent benchmark ./benchmarks/auth.yaml
+tidyrun benchmark ./benchmarks/auth.yaml
 
 ```
 
@@ -3124,9 +3124,9 @@ Installation should eventually be approximately:
 
 ```bash
 
-npm install -g leanagent
+npm install -g TidyRun
 
-leanagent init
+tidyrun init
 
 ```
 
@@ -3138,13 +3138,13 @@ or:
 
 ```bash
 
-npx leanagent init
+npx tidyrun init
 
 ```
 
 
 
-LeanAgent should inspect the repository and detect:
+TidyRun should inspect the repository and detect:
 
 
 
@@ -3172,7 +3172,7 @@ Then:
 
 ```text
 
-LeanAgent Setup
+TidyRun Setup
 
 
 
@@ -3232,7 +3232,7 @@ Then the user continues using their coding agent normally.
 
 
 
-LeanAgent should not require users to:
+TidyRun should not require users to:
 
 
 
@@ -3246,7 +3246,7 @@ LeanAgent should not require users to:
 
 \* manually wrap every shell command,
 
-\* constantly manage LeanAgent.
+\* constantly manage TidyRun.
 
 
 
@@ -3290,7 +3290,7 @@ Suggested structure:
 
 ```text
 
-leanagent/
+TidyRun/
 
 ├── apps/
 
@@ -3442,9 +3442,9 @@ Example:
 
 ```text
 
-\~/.leanagent/
+\~/.tidyrun/
 
-├── leanagent.db
+├── TidyRun.db
 
 ├── artifacts/
 
@@ -3498,7 +3498,7 @@ Never let the database become a dumping ground for unnecessary raw data.
 
 
 
-LeanAgent must support:
+TidyRun must support:
 
 
 
@@ -3548,7 +3548,7 @@ Do not build Linux-only assumptions into core logic.
 
 
 
-LeanAgent itself cannot become the bottleneck.
+TidyRun itself cannot become the bottleneck.
 
 
 
@@ -3588,7 +3588,7 @@ batched where possible
 
 
 
-Benchmark LeanAgent's own overhead.
+Benchmark TidyRun's own overhead.
 
 
 
@@ -3754,7 +3754,7 @@ repair database query
 
 
 
-Benchmarks should test LeanAgent against the same baseline.
+Benchmarks should test TidyRun against the same baseline.
 
 
 
@@ -3766,7 +3766,7 @@ Benchmarks should test LeanAgent against the same baseline.
 
 
 
-LeanAgent's reputation depends on measurable honesty.
+TidyRun's reputation depends on measurable honesty.
 
 
 
@@ -3832,7 +3832,7 @@ Example:
 
 
 
-\# LeanAgent
+\# TidyRun
 
 
 
@@ -3840,7 +3840,7 @@ Example:
 
 
 
-LeanAgent sits beside Codex, Claude Code, Cursor and other coding agents and automatically removes waste:
+TidyRun sits beside Codex, Claude Code, Cursor and other coding agents and automatically removes waste:
 
 
 
@@ -3880,7 +3880,7 @@ Then:
 
 ```bash
 
-npx leanagent init
+npx tidyrun init
 
 ```
 
@@ -3916,7 +3916,7 @@ Claude/Codex running task
 
 
 
-LeanAgent:
+TidyRun:
 
 ⚡ reused unchanged file
 
@@ -4198,7 +4198,7 @@ Explain the tradeoff and pick one.
 
 
 
-LeanAgent should feel:
+TidyRun should feel:
 
 
 
@@ -4278,7 +4278,7 @@ The final architecture should make possible:
 
 &#x20;                   │
 
-Agent → LeanAgent ──┼──────────── Incremental verification
+Agent → TidyRun ──┼──────────── Incremental verification
 
 &#x20;                   │
 
@@ -4316,7 +4316,7 @@ The ultimate ambition is:
 
 
 
-LeanAgent succeeds if controlled experiments demonstrate:
+TidyRun succeeds if controlled experiments demonstrate:
 
 
 
@@ -4604,7 +4604,7 @@ Do not validate only against synthetic examples.
 
 
 
-Test LeanAgent with real repositories and realistic coding-agent sessions.
+Test TidyRun with real repositories and realistic coding-agent sessions.
 
 
 
@@ -4706,11 +4706,11 @@ Example:
 
 ```ts
 
-import { createLeanAgent } from "@leanagent/core";
+import { createTidyRun } from "@tidyrun/core";
 
 
 
-const lean = await createLeanAgent({
+const lean = await createTidyRun({
 
 &#x20; repository: process.cwd()
 
@@ -4738,7 +4738,7 @@ This allows:
 
 
 
-to embed LeanAgent.
+to embed TidyRun.
 
 
 
@@ -4756,7 +4756,7 @@ Support:
 
 ```bash
 
-leanagent ci
+tidyrun ci
 
 ```
 
@@ -4824,7 +4824,7 @@ with cryptographic artifact identities and strict trust boundaries.
 
 
 
-If the event/artifact model becomes useful, define a documented open format for LeanAgent artifacts.
+If the event/artifact model becomes useful, define a documented open format for TidyRun artifacts.
 
 
 
@@ -4836,7 +4836,7 @@ Potentially:
 
 {
 
-&#x20; "schema": "leanagent.artifact/v1",
+&#x20; "schema": "TidyRun.artifact/v1",
 
 &#x20; "kind": "command-result",
 
@@ -4878,7 +4878,7 @@ It should show:
 
 
 
-\* what LeanAgent does,
+\* what TidyRun does,
 
 \* real benchmarks,
 
@@ -4980,7 +4980,7 @@ The desired experience should eventually be as simple as:
 
 ```bash
 
-npx leanagent init
+npx tidyrun init
 
 ```
 
@@ -4998,7 +4998,7 @@ Use Claude Code, Codex, Cursor, etc. normally.
 
 
 
-LeanAgent silently optimizes.
+TidyRun silently optimizes.
 
 
 
@@ -5008,7 +5008,7 @@ Occasionally:
 
 ```text
 
-⚡ LeanAgent
+⚡ TidyRun
 
 
 
@@ -5046,7 +5046,7 @@ That simplicity is critical.
 
 
 
-LeanAgent should eventually become:
+TidyRun should eventually become:
 
 
 
@@ -5160,7 +5160,7 @@ At completion, I expect:
 
 
 
-\* functioning LeanAgent core runtime,
+\* functioning TidyRun core runtime,
 
 \* production CLI,
 
@@ -5214,7 +5214,7 @@ Do not stop when the repository merely compiles.
 
 
 
-The project is finished only when a real developer can install LeanAgent, use it with a supported coding agent on a real repository, and \*\*measure that LeanAgent removed unnecessary work without reducing the quality of the final result.\*\*
+The project is finished only when a real developer can install TidyRun, use it with a supported coding agent on a real repository, and \*\*measure that TidyRun removed unnecessary work without reducing the quality of the final result.\*\*
 
 
 
